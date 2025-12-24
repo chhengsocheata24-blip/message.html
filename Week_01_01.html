@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gift for You 💝</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 24px;
+      border-radius: 18px;
+      max-width: 360px;
+      width: 90%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      position: relative;
+      z-index: 10;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    .gift {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .photo {
+      width: 100%;
+      max-width: 260px;
+      border-radius: 16px;
+      margin: 12px auto;
+      display: block;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .music {
+      margin-top: 16px;
+    }
+
+    .music iframe {
+      width: 100%;
+      height: 180px;
+      border: none;
+      border-radius: 12px;
+    }
+
+    footer {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      opacity: 0.85;
+    }
+
+    /* Snow */
+    .snowflake {
+      position: fixed;
+      top: -10px;
+      color: white;
+      font-size: 1rem;
+      user-select: none;
+      z-index: 9999;
+      pointer-events: none;
+      animation-name: fall;
+      animation-duration: 10s;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0) translateX(0); }
+      100% { transform: translateY(100vh) translateX(20px); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="gift">🎁</div>
+
+    <!-- Photo -->
+    <img src="our-photo.jpg" class="photo" alt="Our Photo">
+
+    <h1>Bong lerb</h1>
+    <p><strong>Gift for you 💝</strong></p>
+    <p>
+      Bong lerb ❤️
+      Wishing you a Merry Christmas filled with joy, laughter, and all the little things that make your heart smile !
+      May your days be cozy, your heart warm. 
+
+      Don't forget to take a little time to rest and care for yourself too 💋🥰. 
+    </p>
+
+    
+    <footer>From my heart ✨</footer>
+  </div>
+
+  <!-- Snow JS -->
+  <script>
+    const snowCount = 30;
+    for(let i=0; i<snowCount; i++){
+      let snow = document.createElement('div');
+      snow.className = 'snowflake';
+      snow.style.left = Math.random()*100 + 'vw';
+      snow.style.fontSize = (Math.random()*10 + 10) + 'px';
+      snow.style.animationDuration = (Math.random()*5 + 5) + 's';
+      snow.innerText = '❄';
+      document.body.appendChild(snow);
+    }
+  </script>
+</body>
+</html>
